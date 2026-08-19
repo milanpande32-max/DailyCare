@@ -1,0 +1,6 @@
+{
+  "name": "DailyCare",
+  "description": "Small habits. Better days. A complete health, water, medicine, sleep, steps, and wellness tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
